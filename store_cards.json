@@ -6,8 +6,8 @@
     "priceOrNote": "متوفرة PDF",
     "actionUrl": "https://example.com",
     "images": [
-      "https://raw.githubusercontent.com/sarab1k/noah/main/physics_1.jpg",
-      "https://raw.githubusercontent.com/sarab1k/noah/main/physics_2.jpg"
+      "https://drive.google.com/file/d/1gJWjke0uyQbM6goUwzBwGjqA__430962/view?usp=drivesdk",
+      "https://drive.google.com/file/d/1gJWjke0uyQbM6goUwzBwGjqA__430962/view?usp=drivesdk"
     ]
   },
   {
@@ -17,7 +17,7 @@
     "priceOrNote": "جاهزة للتحميل",
     "actionUrl": "",
     "images": [
-      "https://raw.githubusercontent.com/sarab1k/noah/main/chem_1.jpg"
+      "https://drive.google.com/file/d/1gJWjke0uyQbM6goUwzBwGjqA__430962/view?usp=drivesdk"
     ]
   }
 ]

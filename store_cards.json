@@ -1,22 +1,34 @@
 [
   {
-    "title": "ملزمة الفيزياء - الفصل الأول",
-    "subtitle": "شرح مبسط مع مسائل وزارية محلولة خطوة بخطوة",
-    "ribbon": "ورود",
-    "priceOrNote": "متوفرة PDF",
-    "actionUrl": "https://example.com",
+    "title": "عنوان البطاقة",
+    "subtitle": "وصف مختصر يظهر أسفل العنوان في المتجر",
+    "ribbon": "شائع",
+    "priceOrNote": "ملاحظة أو سعر",
+    "actionUrl": "",
     "images": [
       "https://lh3.googleusercontent.com/d/1gJWjke0uyQbM6goUwzBwGjqA__430962"
     ]
   },
   {
-    "title": "بطاقات مراجعة الكيمياء",
-    "subtitle": "أهم التعاريف والمعادلات والتفاعلات للمراجعة السريعة",
-    "ribbon": "نوح",
-    "priceOrNote": "جاهزة للتحميل",
+    "title": "عنوان البطاقة",
+    "subtitle": "وصف مختصر يظهر أسفل العنوان في المتجر",
+    "ribbon": "شائع",
+    "priceOrNote": "ملاحظة أو سعر",
+    "actionUrl": "",
+    "images": [
+      "https://lh3.googleusercontent.com/d/1gJWjke0uyQbM6goUwzBwGjqA__430962"
+    ]
+  },
+  {
+    "title": "عنوان البطاقة",
+    "subtitle": "وصف مختصر يظهر أسفل العنوان في المتجر",
+    "ribbon": "شائع",
+    "priceOrNote": "ملاحظة أو سعر",
     "actionUrl": "",
     "images": [
       "https://lh3.googleusercontent.com/d/1gJWjke0uyQbM6goUwzBwGjqA__430962"
     ]
   }
+
+
 ]
